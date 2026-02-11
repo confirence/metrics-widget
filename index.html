@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Показатели — Метрики</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Показатели</h1>
+
+      <div class="table-wrap">
+        <table>
+          <colgroup>
+            <col />
+            <col style="width: 140px" />
+            <col style="width: 200px" />
+            <col style="width: 160px" />
+          </colgroup>
+
+          <thead>
+            <tr>
+              <th>Показатель</th>
+              <th class="blue-back">Текущий день</th>
+              <th>Вчера</th>
+              <th>Этот день недели</th>
+            </tr>
+          </thead>
+
+          <tbody id="metrics-body"></tbody>
+        </table>
+      </div>
+
+      <p class="hint">Нажмите на строку, чтобы увидеть график</p>
+    </main>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>

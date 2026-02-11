@@ -1,0 +1,174 @@
+{
+  "metrics": [
+    {
+      "id": "revenue",
+      "label": "Выручка, руб",
+      "current": 500521,
+      "yesterday": 480521,
+      "change_pct": 4,
+      "weekday_total": 4805121,
+      "series": [
+        120000,
+        320000,
+        420000,
+        450000,
+        430000,
+        420000,
+        500521
+      ]
+    },
+    {
+      "id": "cash",
+      "label": "Наличные",
+      "current": 300000,
+      "yesterday": 300000,
+      "change_pct": 0,
+      "weekday_total": 300000,
+      "series": [
+        300000,
+        300000,
+        300000,
+        300000,
+        300000,
+        300000,
+        300000
+      ]
+    },
+    {
+      "id": "noncash",
+      "label": "Безналичный расчёт",
+      "current": 100000,
+      "yesterday": 100000,
+      "change_pct": 0,
+      "weekday_total": 100000,
+      "series": [
+        100000,
+        100000,
+        100000,
+        100000,
+        100000,
+        100000,
+        100000
+      ]
+    },
+    {
+      "id": "cards",
+      "label": "Кредитные карты",
+      "current": 100521,
+      "yesterday": 100521,
+      "change_pct": 0,
+      "weekday_total": 100521,
+      "series": [
+        80000,
+        90000,
+        100000,
+        110000,
+        100000,
+        95000,
+        100521
+      ]
+    },
+    {
+      "id": "avg_check",
+      "label": "Средний чек, руб",
+      "current": 1300,
+      "yesterday": 900,
+      "change_pct": 44,
+      "weekday_total": 900,
+      "series": [
+        600,
+        800,
+        900,
+        1000,
+        1200,
+        1300,
+        1300
+      ]
+    },
+    {
+      "id": "avg_guest",
+      "label": "Средний гость, руб",
+      "current": 1200,
+      "yesterday": 800,
+      "change_pct": 50,
+      "weekday_total": 800,
+      "series": [
+        500,
+        700,
+        800,
+        900,
+        1100,
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": "del_after",
+      "label": "Удаления из чека (после оплаты), руб",
+      "current": 1000,
+      "yesterday": 1100,
+      "change_pct": -9,
+      "weekday_total": 900,
+      "series": [
+        900,
+        1000,
+        1100,
+        1000,
+        1000,
+        1100,
+        1000
+      ]
+    },
+    {
+      "id": "del_before",
+      "label": "Удаления из чека (до оплаты), руб",
+      "current": 1300,
+      "yesterday": 1300,
+      "change_pct": 0,
+      "weekday_total": 900,
+      "series": [
+        900,
+        1000,
+        1100,
+        1200,
+        1300,
+        1300,
+        1300
+      ]
+    },
+    {
+      "id": "receipts",
+      "label": "Количество чеков",
+      "current": 34,
+      "yesterday": 36,
+      "change_pct": -6,
+      "weekday_total": 34,
+      "series": [
+        20,
+        30,
+        35,
+        34,
+        32,
+        36,
+        34
+      ]
+    },
+    {
+      "id": "guests",
+      "label": "Количество гостей",
+      "current": 34,
+      "yesterday": 36,
+      "change_pct": -6,
+      "weekday_total": 32,
+      "series": [
+        22,
+        28,
+        30,
+        33,
+        31,
+        36,
+        34
+      ]
+    }
+  ]
+}
